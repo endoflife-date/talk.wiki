@@ -1,0 +1,2 @@
+Security patches from March 2021 to April 2022 have been merged to LineageOS 16.0 through 19.
+LineageOS 17.1 builds stopped on January 31st, 2022, to allow space on our infrastructure to begin testing LineageOS 19.
