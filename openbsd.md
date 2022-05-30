@@ -1,0 +1,1 @@
+Yes, there's too many releases listed and the majority ought to be hidden. That will happen with https://github.com/endoflife-date/endoflife.date/issues/50
