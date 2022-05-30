@@ -1,0 +1,1 @@
+Icon Request: https://github.com/simple-icons/simple-icons/issues/6270
