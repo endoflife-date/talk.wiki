@@ -1,0 +1,1 @@
+Extended Commercial Support isn't tracked yet. See https://github.com/endoflife-date/endoflife.date/issues/699, https://github.com/endoflife-date/endoflife.date/pull/1254
