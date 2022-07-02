@@ -1,0 +1,1 @@
+Firefox 102 has both a normal release, and a ESR release.
