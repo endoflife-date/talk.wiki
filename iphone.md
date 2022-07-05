@@ -1,0 +1,1 @@
+[Some iPhones and iPads](https://support.apple.com/en-gb/HT210239) suffered a GPS year rollover issue, and must be upgraded as a result. None of these are supported, so information isn't on the main page.
