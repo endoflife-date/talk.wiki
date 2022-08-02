@@ -1,0 +1,1 @@
+6.0 was published and taken down on the website: https://github.com/endoflife-date/release-data/commit/81a7ba4249fde98debe2e659114ee3203fb32c0a
