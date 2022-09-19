@@ -1,1 +1,1 @@
-The dates are initially approximate (Month, Year) for every release but get more corrected over time. In such cases, pick the 1st of month as the EoL dates when we only have a month/year.
+The EOL dates are initially approximate (Month, Year) for every release but get more corrected over time. In such cases, pick the 1st of month as the EoL dates when we only have a month/year.
