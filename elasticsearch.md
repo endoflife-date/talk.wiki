@@ -1,7 +1,10 @@
 Another way of showing the current Elasticsearch version is to get the root page.
 
-```
+```console
 $ curl -k https://elastic:${PASSWORD}@${ELASTICSEARCH}:9200/
+```
+
+```json
 {
   "name" : "5662bc091087",
   "cluster_name" : "docker-cluster",
