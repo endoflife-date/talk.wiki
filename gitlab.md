@@ -3,4 +3,10 @@ For example the current `15.2.1` links to https://gitlab.com/gitlab-org/gitlab/-
 There is a more accurate link, but that is on their blog post pages: https://about.gitlab.com/releases/2022/07/28/security-release-gitlab-15-2-1-released/.
 
 I am thinking the latter would be best to use, despite the URL having to be put in manually.
-COmments?
+Comments?
+
+---
+
+If you need the helm chart version numbers, a very useful table is maintained at https://docs.gitlab.com/charts/installation/version_mappings.html
+
+Would be nice to add it to the page, but I didn't know where to put these kind of information, especially with `auto:`
