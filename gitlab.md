@@ -7,6 +7,8 @@ Comments?
 
 ---
 
+## Gitlab Helm chart version
+
 If you need the helm chart version numbers, a very useful table is maintained at https://docs.gitlab.com/charts/installation/version_mappings.html
 
 Would be nice to add it to the page, but I didn't know where to put these kind of information, especially with `auto:`
