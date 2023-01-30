@@ -1,0 +1,2 @@
+The Wiki link has a changelog for the latest version, while the currently linked one only has it for 7.4. We want to link to the latest release notes perhaps?
+https://wiki.documentfoundation.org/Releases/7.4.5/RC1
