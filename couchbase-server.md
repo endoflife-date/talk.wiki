@@ -1,0 +1,1 @@
+Using the docker repo as the source for release data is causing some incorrect data. See https://github.com/endoflife-date/endoflife.date/pull/2429
