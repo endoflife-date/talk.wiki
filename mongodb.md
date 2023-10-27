@@ -1,0 +1,1 @@
+The page is missing "extended support" from MongoDB as it is part of extended lifecycle support, but its unclear which all branches are covered, and for how long. See https://github.com/endoflife-date/endoflife.date/issues/2320
