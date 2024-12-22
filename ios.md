@@ -1,0 +1,1 @@
+iOS 17 is no longer supported. It will not receive security updates because iPads are the only devices stuck on 17.
