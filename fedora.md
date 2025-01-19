@@ -3,7 +3,7 @@ I just automatically checked and synchronized all the sources, the issues below 
 I have one different open issue here: The differentiation between the "released" and "latest" columns doesn't really make sens here imo. Fedora gets updated all the time but there are no minor/patch versions. In all but two cases the dates are the same anyway, in those two cases I think on date is wrong. (Early release date from the planning schedule.)
 - dreua 2025-01-19
 
-Also I'm not conviced wiki pages are great for talking :thinking: 
+Also I'm not convinced wiki pages are great for talking :thinking: 
 
 ---
 
