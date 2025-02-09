@@ -1,0 +1,1 @@
+Why is there a eoas column when it is always the same date as eol? /dreua
