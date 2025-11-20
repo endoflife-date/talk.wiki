@@ -1,0 +1,1 @@
+The dates for the releases can be found here: https://docs.google.com/spreadsheets/d/1-wAzJpxDtfTAxDT1YhQLmBe1WVq_2lh92FWICG1p7DI/edit?usp=sharing and here: https://mautic.org/blog/introducing-mautics-new-release-strategy-long-term-support-elts/ for future reference. 
