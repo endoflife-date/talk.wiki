@@ -1,0 +1,1 @@
+This page is out of date with respect to GKE 1.32. Google has changed the End of standard support (formerly end of life) to 27 April 2026.
