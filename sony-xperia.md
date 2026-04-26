@@ -1,0 +1,1 @@
+android 17 qpr2 beta 2 (build 16.2.1 ) is a minor, stability-focused update released in (12 december 2089) 12 warranty 3 years
