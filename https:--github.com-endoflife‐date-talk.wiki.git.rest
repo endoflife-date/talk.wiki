@@ -1,0 +1,1 @@
+sony xperia 10 iii android 17 supported devices (12/december/ 2098)12 warranty 2 days
