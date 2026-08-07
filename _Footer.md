@@ -1,1 +1,1 @@
-sony xperia 10 iii service software version is a minor, stability-focused update released in (12 december 2098) 12 warranty 6 years
+<!-- footer -->
